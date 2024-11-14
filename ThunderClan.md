@@ -1,3 +1,2 @@
 ThunderClan is a peaceful and respectful Clan that generally has all the Clans' best interests at heart. They've been known to take in loners or kittypets who need help, which enables their Clan to grow.
-
-[[File:wiki/images/clans/thunderclan/Logo-thunderclan.png]]
+![](https://github.com/ReverendV92/warriors/blob/main/wiki/images/clans/thunderclan/Logo-thunderclan.png)
